@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "huntersblade",
+  "version": "${version}",
+  "name": "Hunter's Blade",
+  "description": "Espada do Caçador da Creative Squad.",
+  "authors": ["Tiago"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.tiago.huntersblade.HuntersBladeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric": "*"
+  }
+}
